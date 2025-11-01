@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Médica Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="api-key-modal">
+        <div class="modal-content">
+            <h2>Insira sua Chave da API do Gemini</h2>
+            <p>Para usar esta aplicação, você precisa fornecer sua própria chave da API do Google Gemini.</p>
+            <input type="password" id="api-key-input" placeholder="Sua Chave da API">
+            <button id="save-api-key-btn">Salvar e Iniciar</button>
+            <p class="warning"><strong>Aviso:</strong> Sua chave de API será usada apenas para esta sessão e não será armazenada permanentemente. Em um ambiente de produção, as chaves de API nunca devem ser inseridas no lado do cliente. Use um servidor backend para proteger suas chaves.</p>
+        </div>
+    </div>
+
+    <div id="chat-container" class="hidden">
+        <div id="chat-box"></div>
+        <input type="text" id="user-input" placeholder="Digite sua pergunta..." disabled>
+        <button id="send-btn" disabled>Enviar</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
